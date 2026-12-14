@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Header is attached through Kotlin -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fcvHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Input Fragment -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fcvInput"
+        android:name="my.edu.umt.campusconnect.partA.InputFragment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Counter Fragment -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fcvCounter"
+        android:name="my.edu.umt.campusconnect.partA.CounterFragment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Display Fragment -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fcvDisplay"
+        android:name="my.edu.umt.campusconnect.partA.DisplayFragment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

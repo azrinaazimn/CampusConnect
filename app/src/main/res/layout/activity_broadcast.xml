@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Broadcast Lab"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SYSTEM BROADCAST"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvAirplane"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Waiting for airplane mode changes..."
+            android:textSize="18sp"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="#EEEEEE"
+            android:layout_marginBottom="28dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CUSTOM BROADCAST"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnPing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Send custom broadcast" />
+
+        <TextView
+            android:id="@+id/tvPing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No ping received yet"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="#EEEEEE"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
